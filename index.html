@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>מדיניות פרטיות — Alertly</title>
+  <meta name="description" content="מדיניות הפרטיות של האפליקציה Alertly: אילו נתונים נקראים, מה נשמר במכשיר, ומה שותף דרך מודעות ורכישות.">
+  <link rel="icon" href="alertly-logo.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800&display=swap">
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f4f8f7;
+      --text: #1d2b29;
+      --muted: #5d6f6c;
+      --primary: #00796b;
+      --on-primary: #ffffff;
+      --accent: #ffa000;
+      --border: #dde8e6;
+      --g1: #06302b;
+      --g2: #00796b;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #101514;
+        --surface: #172120;
+        --text: #e8f1ef;
+        --muted: #9db3af;
+        --primary: #4db6ac;
+        --on-primary: #00201c;
+        --border: #263634;
+      }
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: "Rubik", Arial, Helvetica, sans-serif;
+      line-height: 1.75;
+      font-size: 17px;
+    }
+    a { color: var(--primary); }
+    .wrap { max-width: 780px; margin: 0 auto; padding: 0 20px; }
+
+    header.site { border-bottom: 1px solid var(--border); background: var(--bg); }
+    header.site .wrap { display: flex; align-items: center; gap: 12px; padding-top: 14px; padding-bottom: 14px; }
+    header.site img { width: 44px; height: 44px; border-radius: 12px; }
+    header.site .name { font-weight: 800; font-size: 20px; }
+    header.site .name small { display: block; font-weight: 400; font-size: 13px; color: var(--muted); }
+
+    .hero {
+      background: linear-gradient(135deg, var(--g1), var(--g2));
+      color: #fff;
+      padding: 44px 0 40px;
+    }
+    .hero h1 { margin: 0 0 8px; font-size: 32px; font-weight: 800; }
+    .hero p { margin: 0; opacity: .9; }
+    .hero .tag {
+      display: inline-block; margin-bottom: 14px; padding: 2px 12px; border-radius: 999px;
+      background: var(--accent); color: #1a1000; font-size: 13px; font-weight: 700;
+    }
+
+    main { padding: 32px 0 56px; }
+    .brief {
+      background: var(--surface); border: 1px solid var(--border); border-inline-start: 5px solid var(--accent);
+      border-radius: 14px; padding: 18px 20px; margin-bottom: 28px;
+    }
+    .brief h2 { margin: 0 0 6px; font-size: 18px; }
+    .brief ul { margin: 6px 0 0; padding-inline-start: 20px; }
+    nav.toc { margin-bottom: 28px; }
+    nav.toc h2 { font-size: 16px; color: var(--muted); margin: 0 0 6px; }
+    nav.toc ol { margin: 0; padding-inline-start: 22px; columns: 2; column-gap: 28px; }
+    @media (max-width: 560px) { nav.toc ol { columns: 1; } }
+
+    section { margin-top: 30px; scroll-margin-top: 12px; }
+    h2.sec { font-size: 22px; margin: 0 0 8px; padding-bottom: 6px; border-bottom: 2px solid var(--primary); }
+    p { margin: 8px 0; }
+    ul { margin: 8px 0; padding-inline-start: 22px; }
+    li { margin: 4px 0; }
+    table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 15px; }
+    th, td { text-align: start; padding: 9px 10px; border: 1px solid var(--border); vertical-align: top; }
+    th { background: var(--surface); }
+    .note { color: var(--muted); font-size: 15px; }
+
+    footer.site { border-top: 1px solid var(--border); background: var(--surface); padding: 22px 0; color: var(--muted); font-size: 15px; }
+  </style>
+</head>
+<body>
+  <header class="site">
+    <div class="wrap">
+      <img src="alertly-logo.png" alt="" width="44" height="44">
+      <div class="name">Alertly<small>מבית Lior Studio</small></div>
+    </div>
+  </header>
+
+  <div class="hero">
+    <div class="wrap">
+      <span class="tag">מדיניות פרטיות</span>
+      <h1>מדיניות הפרטיות של Alertly</h1>
+      <p>עודכן לאחרונה: נובמבר 2026</p>
+    </div>
+  </div>
+
+  <main class="wrap">
+    <div class="brief">
+      <h2>בקצרה</h2>
+      <ul>
+        <li>Alertly קוראת התראות במכשיר שלך כדי להתריע רק כשיש התאמה למילות המפתח שהגדרת. הקריאה וההתאמה מתבצעות במכשיר עצמו.</li>
+        <li>תוכן ההתראות לא נשלח אלינו ולא לאף שרת. אין חשבון משתמש ואין הרשמה.</li>
+        <li>האפליקציה חינמית ומציגה מודעות של Google AdMob. ספק המודעות אוסף נתונים כמפורט בסעיף 5.</li>
+        <li>אנחנו לא מוכרים מידע אישי.</li>
+      </ul>
+    </div>
+
+    <nav class="toc" aria-label="תוכן העניינים">
+      <h2>בעמוד זה</h2>
+      <ol>
+        <li><a href="#what">מה האפליקציה עושה</a></li>
+        <li><a href="#access">הרשאות</a></li>
+        <li><a href="#device">מה נשמר במכשיר</a></li>
+        <li><a href="#not">מה לא נאסף</a></li>
+        <li><a href="#ads">מודעות (Google AdMob)</a></li>
+        <li><a href="#billing">רכישה להסרת מודעות</a></li>
+        <li><a href="#delete">מחיקת מידע</a></li>
+        <li><a href="#security">אבטחה, ילדים ושינויים</a></li>
+        <li><a href="#contact">יצירת קשר</a></li>
+      </ol>
+    </nav>
+
+    <section id="what">
+      <h2 class="sec">1. מה האפליקציה עושה</h2>
+      <p>Alertly מסננת את ההתראות שמגיעות למכשיר שלך לפי מילות מפתח, שמות או ביטויים שהגדרת, ומתריעה רק כשיש התאמה. אתה בוחר מאילו אפליקציות היא קוראת. האפליקציה רק קוראת התראות: היא לא שולחת הודעות, לא משיבה ולא מפעילה אפליקציות אחרות.</p>
+    </section>
+
+    <section id="access">
+      <h2 class="sec">2. הרשאות</h2>
+      <ul>
+        <li><b>גישה להתראות:</b> נדרשת כדי לקרוא את ההתראות ולהשוות אותן לכללים שהגדרת. ההרשאה ניתנת על ידך בהגדרות המערכת, וניתן לבטל אותה בכל עת.</li>
+        <li><b>שליחת התראות:</b> כדי להציג לך התראה כשנמצאת התאמה.</li>
+        <li><b>אינטרנט:</b> משמש להצגת מודעות ולרכישה דרך Google Play. האפליקציה אינה שולחת את תוכן ההתראות באינטרנט.</li>
+        <li><b>התעלמות מחיסכון בסוללה:</b> מאפשרת לאפליקציה להמשיך לפעול ברקע.</li>
+      </ul>
+    </section>
+
+    <section id="device">
+      <h2 class="sec">3. מה נשמר במכשיר</h2>
+      <p>המידע הבא נשמר רק במכשיר שלך ואינו נשלח אלינו:</p>
+      <ul>
+        <li>הכללים שהגדרת (מילות מפתח, מילים לא רצויות, אפליקציות שנבחרו, הגדרות צליל והשהיה).</li>
+        <li>היסטוריית התאמות: כברירת מחדל נשמרת המילה שהתאימה בלבד. שמירת טקסט ההודעה מלא היא אפשרות שאתה בוחר להפעיל בהגדרות, והיא כבויה כברירת מחדל.</li>
+        <li>העדפות האפליקציה, כמו מצב כהה או בהיר.</li>
+      </ul>
+      <p>הגדרות הגיבוי האוטומטי של אנדרואיד כבויות עבור האפליקציה, כך שהנתונים האלה לא נשמרים בענן של Google.</p>
+    </section>
+
+    <section id="not">
+      <h2 class="sec">4. מה לא נאסף</h2>
+      <p>אנחנו לא אוספים: תוכן התראות, הודעות פרטיות, אנשי קשר, מיקום מדויק, סיסמאות, פרטי תשלום או מספרי טלפון. אין באפליקציה חשבון משתמש, ואין אנליטיקה של צד שלישי מלבד ה-SDK של המודעות המתואר בהמשך.</p>
+    </section>
+
+    <section id="ads">
+      <h2 class="sec">5. מודעות (Google AdMob)</h2>
+      <p>האפליקציה חינמית ומציגה מודעות באמצעות Google AdMob. כדי להציג מודעות, ה-SDK של Google אוסף ומשתף עם Google את הנתונים הבאים:</p>
+      <table>
+        <tr><th>סוג נתונים</th><th>מטרה</th></tr>
+        <tr><td>מזהה פרסום ומזהי מכשיר אחרים</td><td>פרסום, ומניעת הונאה</td></tr>
+        <tr><td>מיקום משוער (נגזר מכתובת ה-IP)</td><td>פרסום, ומניעת הונאה</td></tr>
+        <tr><td>אינטראקציות עם האפליקציה והמודעות</td><td>פרסום, ומניעת הונאה</td></tr>
+        <tr><td>יומני קריסה ונתוני ביצועים</td><td>ניתוח ותפעול</td></tr>
+      </table>
+      <p>במדינות שבהן נדרשת הסכמה (למשל האיחוד האירופי) האפליקציה מציגה הודעת הסכמה של Google (UMP) לפני הצגת מודעות מותאמות, ובאפשרותך לשנות את בחירתך בהגדרות האפליקציה. ניתן גם לאפס את מזהה הפרסום או להגביל מודעות מותאמות בהגדרות המכשיר (הגדרות, Google, מודעות).</p>
+      <p>למידע נוסף על האופן שבו Google משתמשת בנתונים: <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">policies.google.com/technologies/partner-sites</a>.</p>
+    </section>
+
+    <section id="billing">
+      <h2 class="sec">6. רכישה להסרת מודעות</h2>
+      <p>האפליקציה מציעה רכישה חד-פעמית להסרת המודעות, בתשלום דרך Google Play. התשלום מעובד על ידי Google, ואנחנו לא מקבלים פרטי כרטיס אשראי או פרטי תשלום. החזרים מטופלים לפי מדיניות Google Play.</p>
+    </section>
+
+    <section id="delete">
+      <h2 class="sec">7. מחיקת מידע</h2>
+      <ul>
+        <li>ניתן למחוק את היסטוריית ההתאמות מתוך האפליקציה, ולהפעיל מחיקה אוטומטית לאחר זמן שתבחר.</li>
+        <li>הסרת האפליקציה מהמכשיר מוחקת את כל הנתונים שנשמרו בה.</li>
+        <li>כיוון שאיננו מחזיקים נתונים עליך בשרתים שלנו, אין לנו מה למחוק בצד שלנו. בקשות הנוגעות לנתונים ש-Google אוספת דרך המודעות מוגשות ל-Google.</li>
+      </ul>
+    </section>
+
+    <section id="security">
+      <h2 class="sec">8. אבטחה, ילדים ושינויים</h2>
+      <p>הנתונים נשמרים במכשיר בלבד, ואנו נוקטים אמצעים סבירים כדי לא לחשוף אותם. כמו בכל תוכנה, אי אפשר להבטיח הגנה מוחלטת.</p>
+      <p>האפליקציה אינה מיועדת לילדים מתחת לגיל 18.</p>
+      <p>ייתכן שנעדכן את המדיניות מעת לעת. התאריך בראש הדף יתעדכן, והמשך השימוש באפליקציה לאחר מכן מהווה הסכמה לנוסח המעודכן.</p>
+    </section>
+
+    <section id="contact">
+      <h2 class="sec">9. יצירת קשר</h2>
+      <p>לשאלות על הפרטיות, ניתן לפנות אלינו במייל: <a href="mailto:contact@liorsstudio.com">contact@liorsstudio.com</a></p>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">© 2026 Lior Studio · Alertly</div>
+  </footer>
+</body>
+</html>
